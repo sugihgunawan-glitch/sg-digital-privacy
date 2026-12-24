@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi - SG Digital Solutions</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f172a;
+      --primary: #ea580c;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: #fb923c;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    main {
+      max-width: 840px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
+    h2 {
+      font-size: 19px;
+      color: var(--accent);
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    .app-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+    .tag {
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .note {
+      background-color: #fff7ed;
+      border-left: 4px solid var(--primary);
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 0 16px 40px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      header h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">SG Digital Solutions</div>
+  <h1>Kebijakan Privasi (Privacy Policy)</h1>
+  <p>Terakhir diperbarui: 25 Desember 2026</p>
+</header>
+
+<main>
+  <article class="card">
+    <h2>1. Pendahuluan &amp; Cakupan Aplikasi</h2>
+    <p>
+      Kebijakan Privasi ini menjelaskan bagaimana <strong>SG Digital Solutions</strong> (dikelola oleh Sugih Gunawan) mengumpulkan, menggunakan, menyimpan, dan melindungi informasi pengguna saat menggunakan aplikasi Android maupun perangkat lunak yang kami kembangkan dan publikasikan saat ini maupun di masa mendatang.
+    </p>
+    <p>Kebijakan ini berlaku secara menyeluruh untuk seluruh portofolio aplikasi kami, termasuk namun tidak terbatas pada:</p>
+    <div class="app-tags">
+      <span class="tag">DapurLoka POS</span>
+      <span class="tag">SGMinimarketPOS</span>
+      <span class="tag">LaundryKu</span>
+      <span class="tag">ServiceKita</span>
+      <span class="tag">Organisasi Sehat</span>
+      <span class="tag">SewaKamar</span>
+      <span class="tag">GalonKu</span>
+      <span class="tag">AntiBoncos</span>
+      <span class="tag">KadoSpesial</span>
+      <span class="tag">KeyMaster</span>
+      <span class="tag">AdminWA Pintar</span>
+      <span class="tag">Aplikasi SG Digital Solutions Lainnya</span>
+    </div>
+    <p>Dengan mengunduh atau menggunakan salah satu aplikasi kami, Anda menyetujui praktik pengelolaan data sebagaimana dijelaskan dalam Kebijakan Privasi ini.</p>
+
+    <h2>2. Penyimpanan Data Lokal (Offline-First)</h2>
+    <p>Sebagian besar aplikasi utilitas dan kasir (POS) dari SG Digital Solutions dirancang dengan arsitektur <strong>offline-first</strong>:</p>
+    <ul>
+      <li>Data usaha, transaksi, daftar produk/layanan, data pelanggan, catatan keuangan, dan pengaturan aplikasi disimpan secara <strong>lokal di perangkat Anda</strong> (seperti penyimpanan internal aplikasi, <code>SharedPreferences</code>, atau database lokal).</li>
+      <li>Kami <strong>tidak mengunggah, menjual, atau menyimpan</strong> data transaksi maupun daftar pelanggan Anda ke server pribadi SG Digital Solutions.</li>
+      <li>Jika Anda menggunakan fitur ekspor/cadangan (<em>backup</em> JSON, CSV, Excel, atau PDF), file cadangan sepenuhnya berada dalam kendali Anda di perangkat atau penyimpanan pilihan Anda.</li>
+    </ul>
+
+    <h2>3. Data Perangkat &amp; Status Lisensi</h2>
+    <p>Untuk keperluan aktivasi lisensi, pencegahan penyalahgunaan, serta peningkatan stabilitas aplikasi, aplikasi kami dapat membaca dan memproses data teknis terbatas berikut:</p>
+    <ul>
+      <li><strong>ID Perangkat (Hardware ID / Android ID):</strong> Digunakan secara terbatas untuk verifikasi status lisensi atau aktivasi fitur Pro pada perangkat yang bersangkutan.</li>
+      <li><strong>Status Lisensi &amp; Telemetri Dasar:</strong> Sebagian aplikasi dapat menggunakan <strong>Firebase Realtime Database</strong> untuk mencatat status perangkat/lisensi dan versi aplikasi guna keperluan dukungan teknis serta manajemen pembaruan.</li>
+    </ul>
+
+    <h2>4. Layanan Pihak Ketiga</h2>
+    <p>Aplikasi kami dapat mengintegrasikan layanan pihak ketiga resmi yang memiliki kebijakan privasi masing-masing:</p>
+    <ul>
+      <li><strong>Google AdMob (Iklan):</strong> Versi gratis aplikasi dapat menampilkan iklan melalui Google AdMob. AdMob dapat mengumpulkan pengidentifikasi iklan perangkat (<em>Advertising ID</em>), informasi perangkat dasar, serta data interaksi iklan untuk menayangkan dan mengukur kinerja iklan.</li>
+      <li><strong>Google Play Billing (Pembelian Dalam Aplikasi):</strong> Transaksi pembelian fitur Pro atau langganan diproses sepenuhnya oleh Google Play. Kami tidak mengumpulkan maupun menyimpan informasi kartu kredit, rekening bank, atau detail pembayaran pribadi Anda.</li>
+      <li><strong>Google Firebase:</strong> Digunakan untuk manajemen perangkat/lisensi, analitik teknis, atau pelaporan gangguan aplikasi (jika diaktifkan pada aplikasi terkait).</li>
+    </ul>
+    <p>Anda dapat meninjau kebijakan privasi resmi penyedia pihak ketiga tersebut di:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google &amp; Google Play</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Kebijakan Iklan &amp; Privasi Google AdMob</a></li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privasi dan Keamanan Google Firebase</a></li>
+    </ul>
+
+    <h2>5. Izin Perangkat &amp; Fitur WhatsApp</h2>
+    <p>Beberapa aplikasi kami menyediakan fitur utilitas untuk mengirim struk, nota, atau laporan kepada pelanggan pengguna melalui WhatsApp atau menu berbagi (<em>Share</em>) bawaan Android:</p>
+    <ul>
+      <li>Teks struk atau gambar nota dikirimkan langsung melalui aplikasi pihak ketiga pilihan pengguna (seperti WhatsApp/WhatsApp Business) atas tindakan manual pengguna sendiri.</li>
+      <li>SG Digital Solutions tidak membaca, menyalin, atau memantau isi percakapan WhatsApp Anda.</li>
+      <li>Izin penyimpanan/file (jika diminta) hanya digunakan untuk menyimpan atau memulihkan file cadangan (<em>backup</em>), laporan Excel/PDF, atau gambar struk.</li>
+    </ul>
+
+    <h2>6. Keamanan &amp; Penghapusan Data</h2>
+    <div class="note">
+      <strong>Kendali Penuh di Tangan Anda:</strong> Karena data operasional utama disimpan secara lokal di perangkat Anda, Anda dapat menghapus seluruh data kapan saja dengan membersihkan data aplikasi (<em>Clear Storage</em>) atau menghapus instalasi (<em>Uninstall</em>) aplikasi dari perangkat Anda.
+    </div>
+    <p>Untuk permintaan penghapusan data identifikasi perangkat/lisensi yang tercatat pada sistem Firebase (jika berlaku pada aplikasi yang Anda gunakan), Anda dapat menghubungi tim dukungan kami melalui kontak di bawah ini.</p>
+
+    <h2>7. Privasi Anak</h2>
+    <p>Aplikasi-aplikasi SG Digital Solutions ditujukan bagi pengguna umum dan pelaku usaha, serta tidak secara sengaja mengumpulkan informasi pribadi yang dapat diidentifikasi dari anak-anak di bawah usia 13 tahun.</p>
+
+    <h2>8. Perubahan Kebijakan Privasi</h2>
+    <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu seiring dengan penambahan aplikasi baru, pembaruan fitur, atau penyesuaian kebijakan Google Play. Setiap perubahan akan langsung dipublikasikan di halaman ini dengan memperbarui tanggal <strong>Terakhir diperbarui</strong> di bagian atas.</p>
+
+    <h2>9. Hubungi Kami</h2>
+    <p>Jika Anda memiliki pertanyaan, laporan kendala, atau permintaan terkait Kebijakan Privasi ini, silakan hubungi kami melalui:</p>
+    <ul>
+      <li><strong>Pengembang:</strong> SG Digital Solutions (Sugih Gunawan)</li>
+      <li><strong>Lokasi:</strong> Tangerang, Banten, Indonesia</li>
+      <li><strong>Layanan Bantuan (WhatsApp):</strong> <a href="https://wa.me/628131773249" target="_blank" rel="noopener noreferrer">+62 813-177-3249</a></li>
+    </ul>
+  </article>
+</main>
+
+<footer>
+  &copy; 2026 SG Digital Solutions. Seluruh hak cipta dilindungi.
+</footer>
+
+</body>
+</html>
